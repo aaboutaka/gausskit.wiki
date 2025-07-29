@@ -49,9 +49,7 @@ Want to contribute? Start here:
 ## 🧠 Maintainer
 
 **Ali Abou Taka**
-📍 Dearborn, Michigan
-🐙 [@aab
-Let me know if you want a full Markdown file to copy or if you want page-by-page breakdowns for each section.outaka](https://github.com/aaboutaka)
+🐙 [@aaboutaka](https://github.com/aaboutaka)
 📧 [abotaka.ali@gmail.com](mailto:abotaka.ali@gmail.com)
 
 ---
